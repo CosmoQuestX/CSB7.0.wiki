@@ -5,7 +5,7 @@ This is an open source image annotation platform suitable for citizen science, c
 
 **Outline:**
 * csb-accounts (for everyone)
-    * Registration
+    * [Registration](https://github.com/CosmoQuestTeam/CSB7.0/wiki/Registration)
         * Informed Consent Wizard
     * Default-Login
     * OAuth-Logins - to be sorted
