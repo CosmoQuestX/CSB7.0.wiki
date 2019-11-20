@@ -5,8 +5,8 @@ This is an open source image annotation platform suitable for citizen science, c
 
 **Outline:**
 * CSB-Accounts (for everyone)
- * Registration
-  * Informed Consent Wizard
+    * Registration
+        * Informed Consent Wizard
 * * Default-Login
 * * OAuth-Logins - to be sorted
 * * dream for future: 2-factor authentication
