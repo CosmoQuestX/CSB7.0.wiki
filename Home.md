@@ -3,6 +3,10 @@
 **Purpose:**
 This is an open source image annotation platform suitable for citizen science, complete with native machine learning tools that can be trained through contributed data. This builds on lessons learned from the not-public prior versions (and their may be ghosts in the system that we are still exorcising).  
 
+**Server Setup:**
+* AWS notes
+* Ubuntu notes
+
 **Outline:**
 * csb-accounts (for everyone)
     * [Registration](https://github.com/CosmoQuestTeam/CSB7.0/wiki/Registration)
