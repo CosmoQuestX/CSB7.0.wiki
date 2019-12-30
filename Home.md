@@ -5,7 +5,7 @@ This is an open source image annotation platform suitable for citizen science, c
 
 **Server Setup:**
 * [AWS notes](https://github.com/CosmoQuestTeam/CSB7.0/wiki/AWS-notes)
-* Ubuntu notes
+* [Ubuntu notes](https://github.com/CosmoQuestTeam/CSB7.0/wiki/Ubuntu-Notes)
 
 **Outline:**
 * csb-accounts (for everyone)
