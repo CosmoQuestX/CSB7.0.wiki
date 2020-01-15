@@ -38,6 +38,9 @@ This is an open source image annotation platform suitable for citizen science, c
 
 * Projects Dashboard (for scientists / admin / SU)
     * Appearance Settings (name, logos, etc)
+        * Source of Data (Left side content)
+        * Purpose of project (right side content)
+        * Expected science outcomes (landing page)
     * Select / Configure Tools
     * Generate Comparison Data
     * Add Languages
