@@ -7,6 +7,14 @@ This is an open source image annotation platform suitable for citizen science, c
 * [AWS notes](https://github.com/CosmoQuestTeam/CSB7.0/wiki/AWS-notes)
 * [Ubuntu notes](https://github.com/CosmoQuestTeam/CSB7.0/wiki/Ubuntu-Notes)
 
+**Templates:**
+* user-block (called by loadUser)
+    * Not logged in? Show Login / Register
+    * Logged in? Show Avatar have float over dropdown div
+        * Total Images in Total projects (link to Stats)
+        * Link to Settings
+        * Run badges along bottom (link to Achievements page)
+
 **Outline:**
 * csb-accounts (for everyone)
     * [Registration](https://github.com/CosmoQuestTeam/CSB7.0/wiki/Registration)
