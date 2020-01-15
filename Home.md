@@ -14,6 +14,10 @@ This is an open source image annotation platform suitable for citizen science, c
         * Total Images in Total projects (link to Stats)
         * Link to Settings
         * Run badges along bottom (link to Achievements page)
+* left sidebar
+* center container
+* right sidebar
+* wide container (merger center and right)
 
 **Outline:**
 * csb-accounts (for everyone)
