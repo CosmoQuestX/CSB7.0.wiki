@@ -19,6 +19,17 @@ This is an open source image annotation platform suitable for citizen science, c
 * right sidebar
 * wide container (merger center and right)
 
+**Theme Elements:**
+All themes must include the following files.
+* style.css
+* header.php
+* footer.php
+* app-template.php
+* home-template.php
+* page-2col-template.php
+* page-3col-template.php
+* register.php
+
 **Outline:**
 * csb-accounts (for everyone)
     * [Default Login](https://github.com/CosmoQuestTeam/CSB7.0/wiki/Default-Login---Auth-System)
