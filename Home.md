@@ -21,7 +21,7 @@ This is an open source image annotation platform suitable for citizen science, c
 
 **Outline:**
 * csb-accounts (for everyone)
-    * Default-Login
+    * [Default Login](https://github.com/CosmoQuestTeam/CSB7.0/wiki/Default-Login---Auth-System)
     * OAuth-Logins - to be sorted
     * dream for future: 2-factor authentication
     * Lost Password Retrieval
