@@ -4,7 +4,7 @@ Implementation:
     * If not logged in, set permissions to none
 
 * Backend
-    * `checkPermissions($allowed)' 
+    * `checkPermissions($allowed)` 
          * $allowed: single string or array of strings of allowed user types.
 
 * Front end
