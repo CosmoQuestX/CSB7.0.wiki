@@ -50,7 +50,7 @@ All themes must include the following files.
         * Activate / Deactivate Plugins
         * Delete Plugin
     * Manage Themes
-        * Add Themes
+        * Add Themes (check that all required files are present)
         * Activate / Deactivate Themes
         * Delete Themes
     * Manage Languages
