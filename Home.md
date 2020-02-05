@@ -11,9 +11,9 @@ This is an open source image annotation platform suitable for citizen science, c
 * user-block (called by loadUser) ![done](https://cosmoquest.s3.amazonaws.com/WebImages/checkmark-28.png)
     * Not logged in? Show Login / Register ![done](https://cosmoquest.s3.amazonaws.com/WebImages/checkmark-28.png)
     * Logged in? Show Avatar ![done](https://cosmoquest.s3.amazonaws.com/WebImages/checkmark-28.png) & have float over dropdown div
-        * Total Images in Total projects (link to Stats)
         * Link to Profile ![done](https://cosmoquest.s3.amazonaws.com/WebImages/checkmark-28.png)
-        * Run badges along bottom (link to Achievements page)
+        * Logout ![done](https://cosmoquest.s3.amazonaws.com/WebImages/checkmark-28.png)
+        * _Run badges along bottom (link to Achievements page)_
 * left sidebar
 * center container
 * right sidebar
