@@ -7,6 +7,15 @@ This is an open source image annotation platform suitable for citizen science, c
 * [AWS notes](https://github.com/CosmoQuestTeam/CSB7.0/wiki/AWS-notes)
 * [Ubuntu notes](https://github.com/CosmoQuestTeam/CSB7.0/wiki/Ubuntu-Notes)
 
+**Installation:**
+* Setup a directory (MySQL or MariaDB) with utf8 / utf8_bin
+* Go to the directory above where you want your code
+* Get the code from `> git clone https://github.com/CosmoQuestTeam/CSB7.0.git`
+* Make sure your directory is owned by the webserver
+  * Ubuntu 'sudo chown -R www-data CSB7.0'
+  * OSX    'sudo chown -R _www CSB7.0'
+* Go to http://yourserver/CSB7.0/csb-installer/ and complete the webform and remember to write down the password it gives you.
+
 **Templates:**
 * user-block (called by loadUser) ![done](https://cosmoquest.s3.amazonaws.com/WebImages/checkmark-28.png)
     * Not logged in? Show Login / Register ![done](https://cosmoquest.s3.amazonaws.com/WebImages/checkmark-28.png)
