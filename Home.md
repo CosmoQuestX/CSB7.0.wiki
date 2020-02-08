@@ -8,7 +8,8 @@ This is an open source image annotation platform suitable for citizen science, c
 * [Ubuntu notes](https://github.com/CosmoQuestTeam/CSB7.0/wiki/Ubuntu-Notes)
 
 **Installation:**
-* Setup a directory (MySQL or MariaDB) with utf8 / utf8_bin
+* Setup a server just like you would for wordpress
+* Add SASS support ([ubuntu instructions here](https://webdesign.tutsplus.com/tutorials/watch-and-compile-sass-in-five-quick-steps--cms-28275))
 * Go to the directory above where you want your code
 * Get the code from `> git clone https://github.com/CosmoQuestTeam/CSB7.0.git`
 * Make sure your directory is owned by the webserver
