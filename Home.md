@@ -6,6 +6,7 @@ This is an open source image annotation platform suitable for citizen science, c
 **Server Setup:**
 * [AWS notes](https://github.com/CosmoQuestTeam/CSB7.0/wiki/AWS-notes)
 * [Ubuntu notes](https://github.com/CosmoQuestTeam/CSB7.0/wiki/Ubuntu-Notes)
+* OSX Notes
 
 **Installation:**
 * Setup a server just like you would for wordpress
