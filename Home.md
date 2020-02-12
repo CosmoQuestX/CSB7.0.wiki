@@ -4,15 +4,15 @@
 This is an open source image annotation platform suitable for citizen science, complete with native machine learning tools that can be trained through contributed data. This builds on lessons learned from the not-public prior versions (and their may be ghosts in the system that we are still exorcising).  
 
 **Server Setup:**
-* [AWS notes](https://github.com/CosmoQuestTeam/CSB7.0/wiki/AWS-notes)
-* [Ubuntu notes](https://github.com/CosmoQuestTeam/CSB7.0/wiki/Ubuntu-Notes)
+* [AWS notes](https://github.com/CosmoQuestX/CSB7.0/wiki/AWS-notes)
+* [Ubuntu notes](https://github.com/CosmoQuestX/CSB7.0/wiki/Ubuntu-Notes)
 * OSX Notes
 
 **Installation:**
 * Setup a server just like you would for wordpress
 * Add SASS support ([ubuntu instructions here](https://webdesign.tutsplus.com/tutorials/watch-and-compile-sass-in-five-quick-steps--cms-28275))
 * Go to the directory above where you want your code
-* Get the code from `> git clone https://github.com/CosmoQuestTeam/CSB7.0.git`
+* Get the code from `> git clone https://github.com/CosmoQuestX/CSB7.0.git`
 * Make sure your directory is owned by the webserver
   * Ubuntu 'sudo chown -R www-data CSB7.0'
   * OSX    'sudo chown -R _www CSB7.0'
@@ -43,11 +43,11 @@ All themes must include the following files.
 
 **Outline:**
 * csb-accounts (for everyone)
-    * [Default Login](https://github.com/CosmoQuestTeam/CSB7.0/wiki/Default-Login---Auth-System)
+    * [Default Login](https://github.com/CosmoQuestX/CSB7.0/wiki/Default-Login---Auth-System)
     * OAuth-Logins - to be sorted
     * dream for future: 2-factor authentication
     * Lost Password Retrieval
-    * [Registration](https://github.com/CosmoQuestTeam/CSB7.0/wiki/Registration)
+    * [Registration](https://github.com/CosmoQuestX/CSB7.0/wiki/Registration)
         * Informed Consent Wizard
     * Suspend / Delete Account
 
