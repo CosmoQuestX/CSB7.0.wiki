@@ -35,3 +35,18 @@ Create the MySQL table and user
 * `mysql -u root -p`
 * `CREATE DATABASE csb DEFAULT CHARACTER SET utf8 COLLATE utf8_bin;`
 * `GRANT ALL ON csb.* TO 'csbuser'@'localhost' IDENTIFIED BY 'password';
+
+## Install PEAR
+* `sudo apt-get install php-pear`
+* `sudo pear install mail`
+* `sudo pear install Net_SMTP`
+* `sudo pear install Auth_SASL`
+* `sudo pear install mail_mime`
+
+## Install SASS (Development Only)
+see [SASS](https://sass-lang.com/install)
+* `sudo apt install nodejs`
+* `sudo apt install npm`
+* `sudo npm install -g sass`
+
+## Launch installer
