@@ -1,12 +1,15 @@
 # Ubuntu 18.04
 ## Initial Server Setup
-`ssh -i KEYNAME.pem ubuntu@server.name`
+SSH to Server as initial user
+* `ssh -i KEYNAME.pem ubuntu@server.name`
+
 setup new sudo user with password
 * `sudo adduser username`
 * `sudo usermod -aG sudo username`
 * `sudo vi /etc/ssh/sshd_config` and set `PasswordAuthentication yes`
 * `sudo systemctl restart sshd`
 * Login as the new user
+
 ## Apache2 Setup
 Install Apache
 * `sudo apt update`
