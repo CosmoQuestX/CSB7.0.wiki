@@ -11,7 +11,9 @@ setup new sudo user with password
 Install Apache
 * `sudo apt update`
 * `sudo apt install apache2` and go to your server root to see if it worked 
+
 Install [Let's Encrypt](https://letsencrypt.org/getting-started/)
+
 Make sure htaccess files will work
 * `sudo vi /etc/apache2/sites-available/YOURCONFIG-le-ssl.conf`
 * add the following block
@@ -21,9 +23,11 @@ Make sure htaccess files will work
 * `sudo apache2ctl configtest`
 * `sudo systemctl restart apache2`
 
-## Install MySQL (You can also use MariaDB
+## MySQL (You can also use MariaDB)
+Install
 * `sudo apt install mysql-server`
 * `sudo mysql_secure_installation` NOTE: the VALIDATE PASSWORD PLUGIN can cause issues. Use with caution if at all.
+
 Create the MySQL table and user
 * `mysql -u root -p`
 * `CREATE DATABASE csb DEFAULT CHARACTER SET utf8 COLLATE utf8_bin;`
