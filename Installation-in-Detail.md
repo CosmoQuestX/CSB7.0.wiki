@@ -36,6 +36,9 @@ Create the MySQL table and user
 * `CREATE DATABASE csb DEFAULT CHARACTER SET utf8 COLLATE utf8_bin;`
 * `GRANT ALL ON csb.* TO 'csbuser'@'localhost' IDENTIFIED BY 'password';
 
+## Install PHP
+* `sudo apt install php libapache2-mod-php php-mysql`
+
 ## Install PEAR
 * `sudo apt-get install php-pear`
 * `sudo pear install mail`
@@ -50,3 +53,7 @@ see [SASS](https://sass-lang.com/install)
 * `sudo npm install -g sass`
 
 ## Launch installer
+* go to where you want to install CSB, example `cd /var/www/html`
+* `sudo git clone https://github.com/CosmoQuestX/CSB7.0.git`
+* Make the software owned by apache `sudo chown -R www-data CSB7.0`
+* go to `https://YOURDOMAIN/CSB7.0/csb-installer/` and follow instructions
