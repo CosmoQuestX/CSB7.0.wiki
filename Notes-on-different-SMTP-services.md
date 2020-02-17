@@ -1,9 +1,8 @@
 Sendgrid
 
-`host: smtp.sendgrid.net
-
+```
+host: smtp.sendgrid.net
 username: apikey
-
 password: APIKEY
-
-port: 587`
+port: 587
+```
