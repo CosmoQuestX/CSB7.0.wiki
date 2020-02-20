@@ -34,7 +34,7 @@ Install
 Create the MySQL table and user
 * `mysql -u root -p`
 * `CREATE DATABASE csb DEFAULT CHARACTER SET utf8 COLLATE utf8_bin;`
-* `GRANT ALL ON csb.* TO 'csbuser'@'localhost' IDENTIFIED BY 'password';
+* `GRANT ALL ON csb.* TO 'csbuser'@'localhost' IDENTIFIED BY 'password';`
 
 ## Install PHP
 * `sudo apt install php libapache2-mod-php php-mysql`
