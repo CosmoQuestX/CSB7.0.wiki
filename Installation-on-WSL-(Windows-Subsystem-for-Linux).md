@@ -2,7 +2,7 @@
 
 WSL (Windows Subsystem for Linux) is a convenient way to run command line Linux apps and services on Windows without having to install and set up complex and big virtual machines. Incidentally, it's also a really convenient way to run development environment intended for use in Linux environments like LAMP (Linux, Apache, MySQL, and PHP) without littering your Windows environment and having to deal with Windows server weirdities.
 
-# Prerequisite
+# Prerequisites
 
 - WSL with Ubuntu (Installation instructions [here](https://docs.microsoft.com/en-us/windows/wsl/install-win10))
 
