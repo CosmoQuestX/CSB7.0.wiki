@@ -6,7 +6,7 @@ WSL (Windows Subsystem for Linux) is a convenient way to run command line Linux 
 
 - WSL with Ubuntu (Installation instructions [here](https://docs.microsoft.com/en-us/windows/wsl/install-win10))
 
-- [Visual Studio Code](https://code.visualstudio.com/download) with the [WSL Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl) (Optional buy highly recommended)
+- [Visual Studio Code](https://code.visualstudio.com/download) with the [WSL Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl) (Optional but highly recommended)
 
 # A Note on Editing Files
 
