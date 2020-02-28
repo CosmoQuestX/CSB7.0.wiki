@@ -127,6 +127,17 @@ Finally, go to your CSB7.0 directory, and type:
 ```sh
 sudo chown -R www-data CSB7.0
 ```
+## Step 5: SASS
+Install SASS using 
+```sh
+sudo apt install nodejs
+sudo apt install npm
+sudo npm install -g sass
+```
+Then go to the CSB7.0 root directory, and type:
+```sh
+sass csb-themes/default/sass/style.scss csb-themes/default/style.css
+```
 
 ## Finally: Test CSB7.0!
 
