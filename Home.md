@@ -3,11 +3,12 @@
 **Purpose:**
 This is an open source image annotation platform suitable for citizen science, complete with native machine learning tools that can be trained through contributed data. This builds on lessons learned from the not-public prior versions (and their may be ghosts in the system that we are still exorcising).  
 
-**Server Setup:**
+**Various Setup Notes:**
 * [AWS notes](https://github.com/CosmoQuestX/CSB7.0/wiki/AWS-notes)
 * [Ubuntu Installation in Detail](https://github.com/CosmoQuestX/CSB7.0/wiki/Installation-in-Detail)
 * OSX Notes
 * [SMTP guide](https://github.com/CosmoQuestX/CSB7.0/wiki/Notes-on-different-SMTP-services)
+* SASS Setting Notes
 
 **Installation:**
 * Setup a server just like you would for wordpress
