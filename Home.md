@@ -96,6 +96,7 @@ All themes must include the following files.
         * Project Data Source Info
         * Project Purpose
         * Project Credits (who are scientists, funding, etc)
+        * Required Acknowledgements
 
 * User Area
     * Track non-login related info
