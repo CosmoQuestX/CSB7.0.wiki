@@ -16,9 +16,9 @@ This is an open source image annotation platform suitable for citizen science, c
 * Go to the directory above where you want your code
 * Get the code from `> git clone https://github.com/CosmoQuestX/CSB7.0.git`
 * Make sure your directory is owned by the webserver
-  * Ubuntu 'sudo chown -R www-data CSB7.0'
-  * OSX    'sudo chown -R _www CSB7.0'
-* Go to http://yourserver/CSB7.0/csb-installer/ and complete the webform and remember to write down the password it gives you.
+  * Ubuntu 'sudo chown -R www-data csb'
+  * OSX    'sudo chown -R _www csb'
+* Go to http://yourserver/csb/csb-installer/ and complete the webform and **remember to write down the password it gives you**.
 
 **Templates:**
 * user-block (called by loadUser) ![done](https://cosmoquest.s3.amazonaws.com/WebImages/checkmark-28.png)
