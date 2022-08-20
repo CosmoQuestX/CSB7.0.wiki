@@ -54,7 +54,7 @@ All themes must include the following files.
     * Suspend / Delete Account
 
 * CSB-Admin Dashboard (for admin / SU)
-    * User Management
+    * [User Management](https://github.com/CosmoQuestX/CSB7.0/wiki/User-Management)
         * Change User Permissions (see DPI209's list)
         * Add users
         * Delete users
