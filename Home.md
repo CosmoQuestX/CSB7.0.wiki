@@ -71,6 +71,7 @@ All themes must include the following files.
         * Assign Scientists
         * (Un)Publish Public
     * Manage Achievements/Badges
+    * Manage Versions / Database revisions 
 
 * Projects Dashboard (for scientists / admin / SU)
     * Appearance Settings (name, logos, etc)
