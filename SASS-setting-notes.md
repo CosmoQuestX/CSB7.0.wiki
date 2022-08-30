@@ -2,7 +2,7 @@
 
 Arguments: 
 
---no-cache --update $ FileName$:../$FileNameWithoutExtension$.css
+--update $ FileName$:../$FileNameWithoutExtension$.css
 
 Output: 
 
