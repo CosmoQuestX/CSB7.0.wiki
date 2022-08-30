@@ -10,4 +10,4 @@ Output:
 
 Working directory: 
 
-$FileDir$
+$ FileDir $
